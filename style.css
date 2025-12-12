@@ -1,0 +1,110 @@
+ 
+body {
+    margin: 0;
+    font-family: sans-serif;
+    background: #37517e;
+    color: white;
+}
+
+/* NAVBAR */
+.navbar {
+    display: flex;
+    justify-content: space-between;
+    padding: 25px 60px;
+}
+
+.nav-links {
+    display: flex;
+    list-style: none;
+    gap: 30px;
+}
+
+
+/* HERO SECTION */
+#hero {
+    display: flex;
+    align-items: center;
+    padding: 100px 40px;
+    justify-content: space-between;
+    
+}
+
+.hero-content {
+    width: 45%;
+}
+
+.hero-content h1 {
+    font-size: 50px;
+    font-weight: 700;
+    line-height: 60px;
+}
+
+.hero-content p {
+    font-size: 18px;
+    margin: 20px 0;
+}
+
+.hero-buttons {
+    margin-top: 25px;
+}
+
+.btn-start {
+    padding: 12px 30px;
+    background: #47b2e4;
+    border-radius: 25px;
+    margin-right: 20px;
+}
+
+.btn-watch {
+    color: white;
+}
+
+/* HERO IMAGE CENTER */
+.hero-img {
+    position: relative;
+    width: 50%;
+
+}
+
+.hero-img img {
+    position: absolute;
+    border-radius: 0;
+}
+
+.hero-img img[src*="laptop"] {
+    position: relative;
+    width: 400px; 
+    display: block;
+    
+}
+
+
+/* Positioning small images exactly around laptop */
+.man1 { width: 150px; bottom: 20px; left: 220px;}
+.man2 { width: 120px; top: 30px; left: 60px; }
+.lady2 { width: 140px; bottom: 20px; left: 20px;}
+
+.mobile { width: 110px; bottom: -50px; left: 20px; filter: }
+.chart { width: 120px; top: -70px; right: 250px; filter: }
+.cloud { width: 120px; top: -50px; left: 200px; filter: }
+.server { width: 110px; bottom: 50px; left: -60px; }
+.wifi {width: 150px; bottom: -50px; left: 300px; }
+.bar {width: 80px; top: 50px; left: 140px; }
+.wifi1 {width: 40px; top: 200px; left: 350px; filter: drop-shadow(0 6px 10px rgba(255,255,255,0.85)); }
+.message {width: 120px; top: 20px; left: -60px; filter:drop-shadow(0 6px 10px rgba(255,255,255,0.85)); }
+
+/* CLIENTS SECTION */
+#clients {
+    background: white;
+    padding: 40px 50px;
+    display: flex;
+    justify-content: center;
+    gap: 60px;
+}
+
+#clients img {
+    width: 120px;
+    margin: 10px;
+    filter: grayscale(100%);
+    opacity: 0.7;
+}
